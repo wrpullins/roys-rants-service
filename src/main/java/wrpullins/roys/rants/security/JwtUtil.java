@@ -8,7 +8,7 @@ import io.jsonwebtoken.security.Keys;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
-import wrpullins.roys.rants.dto.response.JwtToken;
+import wrpullins.roys.rants.login.JwtToken;
 import wrpullins.roys.rants.user.UserDbo;
 
 import java.security.Key;

@@ -1,4 +1,4 @@
-package wrpullins.roys.rants.dto.response;
+package wrpullins.roys.rants.login;
 
 import lombok.Builder;
 import lombok.Getter;

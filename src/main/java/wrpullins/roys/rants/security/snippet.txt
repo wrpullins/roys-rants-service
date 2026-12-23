@@ -1,0 +1,1 @@
+http://roys-rants-api.us-east-1.elasticbeanstalk.com/swagger-ui/index.html
